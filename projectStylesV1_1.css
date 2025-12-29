@@ -1,0 +1,974 @@
+*{
+    
+    margin: 0;
+    padding: 0;
+    /* background-color: rgb(242, 242, 242); */
+    box-sizing: border-box;
+}
+
+/* width */
+::-webkit-scrollbar {
+    width: 10px;
+}
+  
+/* Track */
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px grey; 
+    border-radius: 10px;
+}
+   
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: rgb(255, 255, 255); 
+    border-radius: 10px;
+}
+  
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #7c7c7c; 
+}
+
+.body {
+    background-color: rgb(0, 0, 0);
+    
+    transition: 0.4s;
+    overflow-x: hidden;
+}
+
+.wrapper {
+    /* background-color: rgb(230, 227, 227); */
+    display: grid;
+    grid-template-columns: repeat(14, 1fr);
+    grid-auto-rows: minmax(100px, 109px);
+
+}
+
+h3 {
+    font-family: 'Roboto', sans-serif;
+    padding-left: 10px;
+    /* color: aquamarine; */
+    margin-top: -20px;
+    transition: 0.7s;
+}
+
+h3:hover {
+    font-size: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    font-family: 'Roboto', sans-serif;
+    color: rgb(7, 7, 7);
+    height: 62px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: blur(1px);
+    /* text-shadow: 0 0 5px rgb(76, 76, 76); */
+    transition: 0.3s;
+    
+}
+
+a {
+    text-decoration: none;
+}
+
+h2 {
+    font-family: 'Roboto', sans-serif;
+    color: rgb(7, 7, 7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 20px 20px 0px;
+    filter: blur(.7px);
+    /* text-shadow: 0 0 5px rgb(76, 76, 76); */
+    transition: 0.3s;
+}
+
+h4 {
+    font-family: 'Roboto', sans-serif;
+    color: rgb(242, 242, 242);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+
+/* Project Components */
+/* Project Intro */
+.projectCopyBox {
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 2px;
+    border-color: rgb(201, 201, 201);
+    display: flex;
+    width: 100%;
+    /* height: 50%; */
+    margin: 50px 0 50px 0;
+}
+
+.projectTitleBox {
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgb(201, 201, 201);
+    /* padding: 20px; */
+    width: 100%;
+    height: 100%;
+    border-top: 0;
+    border-right: 0px;
+    border-bottom: 0;
+    border-left: 0;
+}
+
+.projectTitleBox1 {
+    border-style: solid;
+    
+    border-color: rgb(201, 201, 201);
+    /* padding: 20px; */
+    width: 100%;
+    height: 100%;
+    border-top: 0;
+    /* border-right: 0; */
+    border-bottom: 0;
+    /* border-left: 0; */
+    
+}
+
+.projectTitleBox2 {
+    border-style: solid;
+    
+    width: 400px;
+    border-color: rgb(201, 201, 201);
+    /* padding: 20px; */
+    width: 50%;
+    height: 100%;
+    border-top: 0;
+    border-right: 0;
+    border-bottom: 0;
+    border-left: 0;
+}
+
+.projectCopyTitle {
+    font-family: 'Roboto', sans-serif;
+    color: rgb(242, 242, 242);
+    font-size: 20px;
+    padding: 10px;
+}
+
+.projectCopy {
+    font-family: 'Roboto', sans-serif;
+    color: rgb(172, 172, 172);
+    font-size: 12px;
+    padding: 0 10px 20px 10px;
+    
+}
+
+/* 4 x 4 grid */
+
+.project4x4Grid {
+    /* border-color: rgb(243, 109, 109); */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* flex-direction: column; */
+
+    height: 700px;
+    margin: 50px 0 50px 0;
+}
+
+.project4x4Box {
+    /* height: 100px; */
+    overflow: hidden;
+    border-radius: 15px;
+    margin: 10px;
+    width: 45%;
+    height: 50%;
+    background-color: rgb(242, 242, 242);
+    
+}
+.project4x4Box .project4x4Img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.project4x4Img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.inline {
+    display: flex;
+    /* justify-content: center; */
+}
+
+.aboutImageBox {
+    display: flex;
+    align-items: center;
+}
+
+.selfPhoto{
+    width: 300px;
+    margin: 0 0px 0px 0;
+}
+
+.aboutImgName {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.name {
+    font-family: 'Roboto', sans-serif;
+    color: rgb(7, 7, 7);
+    font-size: 30px;
+    /* padding: 10px 0 0 0; */
+}
+
+.youtubeVideo {
+    width: 100%;
+    height: 600px;
+}
+
+.aboutTextBox {
+    margin: 30px 0 0 30px;
+    width: 400px;
+}
+
+.aboutTextTitle {
+    z-index: 500;
+    font-family: 'Roboto', sans-serif;
+    color: rgb(21, 21, 21);
+    font-size: 35px;
+    padding: 0 0 20px 0;
+}
+
+.aboutText {
+    z-index: 500;
+    font-family: 'Roboto', sans-serif;
+    color: rgb(21, 21, 21);
+    
+    padding: 0 0 0 0;
+    
+}
+
+
+
+.aboutCopyBox {
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    flex-direction: column;
+    /* margin: 0 0px 0 20px; */
+    padding: 0 20px 0 20px;
+}
+
+.aboutCopy {
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    color: rgb(7, 7, 7);
+    padding: 2px 0 2px 0;
+}
+.aboutCopyBody1 {
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    color: rgb(139, 139, 139);
+    /* padding: 10px 0 10px 0; */
+}
+
+.aboutCopyBody {
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    color: rgb(139, 139, 139);
+    padding: 10px 0 10px 0;
+}
+
+.aboutShape1 {
+    z-index: 100;
+    height: 2px;
+    width: 482px;
+    background-color: black;
+    border-radius: 8px 0 8px 0;
+}
+
+.aboutShape2 {
+    z-index: 100;
+    height: 420px;
+    width: 2px;
+    background-color: black;
+    border-radius: 8px 0 8px 0;
+    padding: 0 1px 0 1px;
+}
+
+a {
+    color: rgb(248, 31, 15);
+}
+
+.aboutShape3 {
+    height: 2px;
+    width: 120%;
+    background-color: black;
+    border-radius: 8px 0 8px 0;
+}
+
+
+
+.projectTitle {
+    display: flex;
+    justify-content: left;
+    font-size: 40px;
+    font-family: 'Roboto', sans-serif;
+    color: rgb(242, 242, 242);
+    padding: 0px 400px 0px 30px;
+    filter: blur(0px);
+}
+
+.projectBody {
+    display: flex;
+    font-size: 20px;
+    font-family: 'Roboto', sans-serif;
+    color: rgb(242, 242, 242);
+    padding: 20px 400px 50px 30px;
+    filter: blur(0px);
+}
+
+.copyContainer {
+    display: flex;
+    margin-top: 200px;
+    
+}
+
+.copyLine {
+    /* display: flex; */
+    background-color: rgb(242, 242, 242);
+    width: 30px;
+    height: 138px;
+    margin-top: 16px;
+    
+}
+
+.PDFlink {
+    font-family: 'Roboto', sans-serif;
+    
+}
+
+
+.logoImg {
+    z-index: 1000;
+    position: fixed;
+    
+    top: 2%;
+    left: 1%;
+    transition: 0.7s;
+}
+
+
+.static {
+    z-index: 200;
+    position: absolute;
+    background:white ;
+    /* filter: blur(.7px); */
+    transition: 0.7s;
+    width: 80px;
+    
+}
+
+.AKLogoGIF {
+    z-index: 100;
+    position: absolute;
+    /* background:white ; */
+    opacity: 1;
+    transition: 0.7s;
+    width: 80px;
+}
+
+
+
+
+.logoW {
+    display: block;
+    position: absolute;
+    
+    width: 80px;
+    filter: blur(.7px);
+    transition: 0.7s;
+}
+
+.static:hover {
+    
+    opacity: 0;
+
+    
+}
+
+.projectButtonContainer {
+    display: flex;
+    padding: 20px 20px 100px 20px;
+}
+
+.projectButton {
+    display: flex;
+    background-color: rgb(242, 242, 242);
+    border-radius: 30px;
+    padding: 20px 40px 20px 40px;
+    transition: .3s;
+}
+
+.projectButton:hover {
+    filter: blur(0px);
+    font-size: 28px;
+    border-radius: 35px;
+}
+
+.resumeLetterofRec {
+    display: flex;
+    font-family: 'Roboto', sans-serif;
+    color: rgb(7, 7, 7);
+    /* flex-direction: ; */
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    
+}
+
+.resumeLetterofRec1 {
+    border-radius: 40px;
+    outline-style: solid;
+    padding: 10px;
+    margin-right: 50px;
+}
+
+.resumeLetterofRec2 {
+    border-radius: 40px;
+    outline-style: solid;
+    padding: 10px;
+    margin-left: 50px;
+}
+
+.resumeLetterofRec1:hover {
+    font-size: 18px;
+   
+}
+
+.resumeLetterofRec2:hover {
+    font-size: 18px;
+    
+}
+
+.body1 {
+    
+    display: flex;
+    grid-column: 2/15;
+    z-index: 100;
+    user-select: none;
+    background-color: rgba(7, 7, 7, 0.649);
+    backdrop-filter: blur(8px);
+    transition: 0.4s;
+    position: absolute;
+    
+    /* top:  -25000px; */
+    /* width: 100%; */
+    
+}
+
+.body2 {
+    display: flex;
+    justify-content: center;
+    grid-column: 2/14;
+    grid-row:3/8 ;
+    z-index: 100;
+}
+
+
+
+
+.projectNewProcessPage {
+    display: flex;
+    /* opacity: 0%; */
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0px 340px 0px 340px;
+    background-color: rgb(0, 0, 0);
+}
+
+.processImg4 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 20px;
+    
+}
+
+.processImgJewelry {
+    display: flex;
+    justify-content: center;
+    /* flex-direction: column; */
+    width: 80%;
+    padding-top: 50px;
+}
+
+.imgBoxPlacement{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    grid-column: 2/13;
+    grid-row: 2/10;
+    /* object-fit: cover; */
+}
+
+.imgBox {
+    display: flex;
+    justify-content: center;
+    /* object-fit: contain; */
+    /* flex-direction: column; */
+    /* flex-wrap: wrap; */
+    
+    /* padding: 200px 0 0 200px; */
+    width: 100%;
+    /* grid-row: 2/10; */
+    /* object-fit: contain; */
+}
+
+.imgStatic {
+    /* max-width:20%;
+    max-height:20%; */
+    display: flex;
+    overflow: hidden;
+    justify-content: center;
+    /* align-self: center; */
+    overflow: hidden;
+    width: fit-content;
+    object-fit: contain;
+    height: 210px;
+    transition: 1s;
+}
+
+.imgContraints {
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    /* width: 100%; */
+    object-fit: contain;
+    
+}
+
+
+.imgStatic:hover {
+    width: fit-content ;
+    height: 300px;
+    
+    z-index: 300;
+}
+
+
+
+.nextButton{
+    z-index: 300;
+    opacity: 1;
+    width: 0; 
+    height: 0; 
+    position: fixed;
+    display: flex;
+    /* bottom: 20%; */
+    top: 70%;
+    left: 0%;
+    transform: rotate(-90deg);
+    margin-top: 10px;
+    margin-left: 30px;
+    border-top: 20px solid transparent;
+    border-bottom: 20px solid transparent;
+    border-right: 40px solid rgb(242, 242, 242);
+    /* border-radius: 50px 50px 50px 50px; */
+    padding: 0px 10px 0px 0px;
+    transition: 0.7s;
+
+}
+
+.nextButton:hover {
+    margin-top: 30px;
+}
+
+
+
+
+
+
+/* Phone Size */
+
+@media only screen and (max-width: 768px) {
+
+    .logoImg {
+        z-index: 1000;
+        position: fixed;
+        top: 2%;
+        left: 2%;
+        transition: 0.7s;
+    }
+    
+    
+    
+    .logoW {
+        display: block;
+        width: 30px;
+        filter: blur(.7px);
+        transition: 0.7s;
+    }
+    
+    .projectButtonContainer {
+        display: flex;
+        padding: 20px 20px 100px 20px;
+    }
+    
+    .projectButton {
+        display: flex;
+        font-size: 15px;
+        background-color: rgb(242, 242, 242);
+        border-radius: 30px;
+        padding: 20px 40px 20px 40px;
+        transition: .3s;
+    }
+    
+    .projectButton:hover {
+        filter: blur(0px);
+        font-size: 20px;
+        border-radius: 35px;
+    }
+
+    .projectTitle {
+        display: flex;
+        justify-content: left;
+        font-size: 30px;
+        font-family: 'Roboto', sans-serif;
+        color: rgb(242, 242, 242);
+        padding: 0px 30px 0px 30px;
+        filter: blur(0px);
+    }
+    
+    .projectBody {
+        display: flex;
+        font-size: 12px;
+        font-family: 'Roboto', sans-serif;
+        color: rgb(242, 242, 242);
+        padding: 0px 30px 50px 30px;
+        filter: blur(0px);
+    }
+    
+    .copyContainer {
+        display: flex;
+        margin-top: 100px;
+        width: 100%;
+    }
+    
+    .copyLine {
+        /* display: flex; */
+        background-color: rgb(242, 242, 242);
+        width: 30px;
+        height: 50px;
+        margin-top: 16px;
+    }
+
+    .inline {
+        display: block;
+    }
+
+    .projectCopyBox {
+        display: flex;
+        flex-direction: column;
+        border-style: solid;
+        border-radius: 10px;
+        border-width: 2px;
+        border-color: rgb(201, 201, 201);
+        display: flex;
+        width: 300px;
+        height: 100%;
+        margin: 50px 0 50px 0;
+    }
+
+    .projectTitleBox {
+        border-style: solid;
+        border-width: 2px;
+        border-color: rgb(201, 201, 201);
+        /* padding: 20px; */
+        width: 100%;
+        height: 100%;
+        border-top: 0;
+        border-right: 0px;
+        border-bottom: 0;
+        border-left: 0;
+    }
+    
+    .projectTitleBox1 {
+        border-style: solid;
+        
+        border-color: rgb(201, 201, 201);
+        /* padding: 20px; */
+        width: 100%;
+        height: 100%;
+        border-top: 2px solid rgb(201, 201, 201);
+        border-right: 0;
+        border-bottom: 2px solid rgb(201, 201, 201);
+        border-left: 0;
+        
+    }
+    
+    .projectTitleBox2 {
+        border-style: solid;
+        
+        width: 400px;
+        border-color: rgb(201, 201, 201);
+        /* padding: 20px; */
+        width: 100%;
+        height: 100%;
+        border-top: 0;
+        border-right: 0;
+        border-bottom: 0;
+        border-left: 0;
+    }
+    
+    
+    .projectCopyTitle {
+        font-family: 'Roboto', sans-serif;
+        color: rgb(242, 242, 242);
+        font-size: 20px;
+        padding: 10px;
+    }
+    
+    .projectCopy {
+        font-family: 'Roboto', sans-serif;
+        color: rgb(172, 172, 172);
+        font-size: 12px;
+        padding: 0 10px 20px 10px;
+        
+    }
+    
+    
+    .body1 {
+        
+        display: flex;
+        grid-column: 2/15;
+        margin-top: 40px;
+        z-index: 100;
+        user-select: none;
+        background-color: rgba(7, 7, 7, 0.649);
+        backdrop-filter: blur(8px);
+        transition: 0.4s;
+        position: absolute;
+        
+        /* top:  -25000px; */
+        /* width: 100%; */
+        
+    }
+
+    .body2 {
+        /* display: flex;
+        align-items: center; */
+        grid-column: 3/13;
+        grid-row:2/11 ;
+        z-index: 100;
+    }
+    
+    .projectNewProcessPage {
+        display: flex;
+        /* opacity: 0%; */
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding-left: 0px;
+        padding: 0px;
+        background-color: black;
+    }
+
+    .inline {
+        display: flex;
+        flex-direction: column;
+        /* justify-content: center; */
+        padding: 0 0 0 60px;
+    }
+
+    .youtubeVideo {
+        width: 100%;
+        height: 200px;
+    }
+
+    .selfPhotoBox {
+        display: block;
+        
+
+    }
+
+    .aboutImageBox {
+        display: flex;
+        align-items: center;
+    }
+
+    .selfPhoto{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 200px;
+        margin: 0 0px 0px 0;
+    }
+
+    .aboutCopyBox {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        /* margin: 0 20px 0 20px; */
+        padding: 0 20px 0 20px;
+    }
+
+    .aboutCopyBody1 {
+        font-size: 15px;
+        width: 300px;
+        font-family: 'Roboto', sans-serif;
+        color: rgb(139, 139, 139);
+        /* padding: 10px 0 10px 0; */
+    }
+
+    
+    
+    .aboutCopyBody {
+        font-size: 12px;
+        width: 100px;
+        font-family: 'Roboto', sans-serif;
+        color: rgb(139, 139, 139);
+        padding: 4px 0px 4px 0px;
+        
+    }
+
+    .aboutCopy {
+        font-size: 12px;
+        font-family: 'Roboto', sans-serif;
+        color: rgb(7, 7, 7);
+        padding: 5px 0 5px 0;
+    }
+
+    .name {
+        font-size: 25px;
+        padding: 20px 0 0 0;
+    }
+
+    .aboutTextBox {
+        margin: 0 0 0 0px;
+    }
+
+    .aboutTextTitle {
+        z-index: 500;
+        font-family: 'Roboto', sans-serif;
+        color: rgb(21, 21, 21);
+        font-size: 30px;
+        padding: 20px 0 20px 0;
+    }
+
+    .aboutText {
+        padding: 10px 0px 0px 0px;
+    }
+    
+    .processImg4 {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        width: 100%;
+        padding-bottom: 20px;
+    }
+
+    .aboutShape1 {
+        height: 2px;
+        width: 344px;
+        background-color: black;
+        border-radius: 8px 0 8px 0;
+    }
+
+    .aboutShape2 {
+        height: 295px;
+        width: 2px;
+        background-color: black;
+        border-radius: 8px 0 8px 0;
+        padding: 0 1px 0 1px;
+    }
+
+    .imgBoxPlacement{
+        display: block;
+        /* justify-content: center;
+        align-items: center;
+        flex-direction: column; */
+        /* flex-wrap: wrap; */
+        grid-column: 4/13;
+        grid-row: 2/20;
+        /* object-fit: cover; */
+    }
+    
+    .imgBox {
+        display:flex ;
+        /* object-fit: contain; */
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        /* flex-wrap: wrap; */
+        
+        /* padding: 200px 0 0 200px; */
+        width: 100%;
+        /* height: 100%; */
+        /* grid-row: 2/10; */
+        /* object-fit: contain; */
+    }
+    
+    .imgStatic {
+        /* max-width:20%;
+        max-height:20%; */
+        display: flex;
+        overflow: hidden;
+        justify-content: center;
+        /* align-self: center; */
+        overflow: hidden;
+        width: 210px;
+        height: fit-content;
+        transition: 0.7s;
+    }
+    
+    .imgContraints {
+        
+        width: 100%;
+        object-fit: contain;
+        transition: 0.7s;
+    }
+    
+    
+    .imgStatic:hover {
+        width: 300px;
+        height: fit-content;
+        transition: 0.7s;
+        z-index: 300;
+    }
+
+    .static {
+        z-index: 200;
+        position: absolute;
+        background:white ;
+        /* filter: blur(.7px); */
+        transition: 0.7s;
+        width: 50px;
+        
+    }
+    
+    .AKLogoGIF {
+        z-index: 100;
+        position: absolute;
+        /* background:white ; */
+        opacity: 1;
+        transition: 0.7s;
+        width: 50px;
+    }
+
+
+}

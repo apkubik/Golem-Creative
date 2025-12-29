@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="stylesV1_1.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@100;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@900&display=swap" rel="stylesheet">
+
+    <title>Andrew Kubik Designs</title>
+</head>
+
+<body class="body">
+    <nav id="nav" class="nav" style="opacity: 1; ">
+        <div class="drawer">
+            <div class="cat1" id="GD" onclick="graphicDesign()" style="cursor: pointer;"><h1 class="type" id="GD1">Graphic Design</h1>
+                <div class="underline" id="underline"></div>
+            </div> 
+        <div class="nav2">
+            <div class="triangle" id="triangle"></div>
+            <div class="navLine" id="navLine"></div>
+            <div class="filter" id="filter" style="padding-right: 16px;">
+                <h3 class="type" onclick="graphicDesign()" style="cursor: pointer;">all</h3>
+                <h3 class="type" onclick="GDFilter1()" style="cursor: pointer;">illustration</h3>
+                <h3 class="type" onclick="GDFilter2()" style="cursor: pointer;">identity</h3>
+                <h3 class="type" onclick="GDFilter3()" style="cursor: pointer;">editorial</h3>
+                <h3 class="type" onclick="GDFilter4()" style="cursor: pointer;">web</h3>
+                <h3 class="type" onclick="GDFilter5()" style="cursor: pointer;">product</h3>
+                <h3 class="type" onclick="GDFilter6()" style="cursor: pointer;">video</h3>
+            </div>
+        </div>
+    </div>
+    <div class="drawer">
+        <div class="cat2" id="CA" onclick="illustration()" style="cursor: pointer;"><h1 class="type" id="CA1">Illustration</h1>
+            <div class="underline1" id="underline1"></div></div>
+        <div class="nav2">
+            <div class="triangle1"></div>
+            <div class="navLine1"></div>
+            <div class="filter1" style="padding-right: 10px;">
+                <h3 class="type" onclick="illustration()" style="cursor: pointer;">all</h3>
+                <h3 class="type" onclick="CAFilter1()" style="cursor: pointer;">concept art</h3>
+                <h3 class="type" onclick="CAFilter2()" style="cursor: pointer;">illustrations</h3>
+                <h3 class="type" onclick="CAFilter3()" style="cursor: pointer;">comics</h3>
+            </div>
+        </div>
+    </div>
+    <div class="drawer">
+        <div class="cat3" id="I" onclick="temp()" style="cursor: pointer;"><h1 class="type" id="I1">Jewelry</h1>
+            <div class="underline2" id="underline2"></div></div>
+        <div class="nav2">
+            <div class="triangle2"></div>
+            <div class="navLine2"></div>
+            <div class="filter2" >
+                <h3 class="type">all</h3>
+                <!-- <h3 class="type">abstract</h3>
+                <h3 class="type">character</h3>
+                <h3 class="type">environment</h3>
+                <h3 class="type">portraits</h3> -->
+            </div>
+        </div>
+    </div>
+    <!-- <div class="drawer">
+        <div class="cat4" id="PE" onclick="photoEditing()" style="cursor: pointer;"><h1 class="type">Photo Editing</h1>
+            <div class="underline3"></div>
+        </div>
+        <div class="nav2">
+            <div class="triangle3"></div>
+            <div class="navLine3"></div>
+            <div class="filter3" style="padding-right: 47px;">
+                <h3 class="type">all</h3>
+                <h3 class="type">homes</h3>
+                
+            </div>
+        </div>
+    </div> -->
+    
+        <div class="contact">
+            <h2 id="home" onclick="homeFun()" style="cursor: pointer;" class="home">Home</h2>
+            <h2 id="homeMobile" onclick="homeMobileFun()" style="cursor: pointer;" class="homeMobile">Home</h2>
+
+            <a  href="about.html"><h2 class="aboutButton" id="about">About</h2></a>
+            <!-- <h2 id="aboutMobile" onclick="aboutMobileFun()" style="cursor: pointer;" class="aboutMobile">About</h2> -->
+            
+            <h2 id="contact" onclick="contactFun()" style="cursor: pointer;" class="contactButton">Contact</h2>
+            <h2 id="contactMobile" onclick="contactMobileFun()" style="cursor: pointer;" class="contactMobile">Contact</h2>
+            <!-- <h2 id="resume" onclick="resumeFun()" style="cursor: pointer;" class="resume">Resume</h2> -->
+            <!-- <h2 id="resumeMobile" onclick="resumeMobileFun()" style="cursor: pointer;" class="resumeMobile">Resume</h2> -->
+        </div>
+        <div class="socialMedia">
+            <a target="_blank" href="https://www.instagram.com/artofgolem/"><img class="SM" src="/images/Icon awesome-instagram.png" alt=""></a>
+            <a target="_blank" href="https://www.artstation.com/artofgolem"><img class="SM" src="/images/Icon awesome-artstation.png" alt=""></a>
+            <a target="_blank" href="https://www.youtube.com/@ArtofGolem/videos"><img class="SM" src="/images/YoutubeLogo.png" alt=""></a>
+            <a target="_blank" href="https://twitter.com/ArtofGolem"><img class="SM" src="/images/Icon awesome-twitter-square.png" alt=""></a>
+
+            <a target="_blank" href="https://www.instagram.com/artofgolem/"><img class="SMW" src="/images/Icon awesome-instagramW.png" alt=""></a>
+            <a target="_blank" href="https://www.artstation.com/artofgolem"><img class="SMW" src="/images/Icon awesome-artstationW.png" alt=""></a>
+            <a target="_blank" href="https://www.youtube.com/@ArtofGolem/videos"><img class="SMW" src="/images/YoutubeLogoW.png" alt=""></a>
+            <a target="_blank" href="https://twitter.com/ArtofGolem"><img class="SMW" src="/images/Icon awesome-twitter-squareW.png" alt=""></a>
+        </div>
+    </nav>
+
+    <div id="logoImg" class="logoImg">
+        <!-- <img id="logo" onclick="homeFun()" style="cursor: pointer;" class="logo" src="/images/Personal_LogoBlack.png" alt=""> -->
+
+        <img onclick="homeFun()" style="cursor: pointer;" id="logo"   class="static"  src="/images/AKLogoMotionGraphicStatic.gif" alt=""> 
+        <img onclick="homeFun()" id="AKLogoGIF" class="AKLogoGIF" src="/images/AKLogoMotionGraphic.gif" alt="">
+
+        <img onclick="homeFun()" style="cursor: pointer;" id="logoW"   class="staticW"  src="/images/AKLogoMotionGraphicStaticWhite.gif" alt=""> 
+        <img onclick="homeFun()" id="AKLogoGIFW" class="AKLogoGIFW" src="/images/AKLogoMotionGraphicWhite.gif" alt="">
+        
+        <!-- <img id="logoW" onclick="homeFun()" style="cursor: pointer;" class="logoW" src="/images/Personal_LogoWhite.png" alt=""> -->
+    </div>
+
+    <div id="navButton" onclick="navButton()" style="cursor: pointer;" class="navButton"></div>
+
+    <div class="navButtonMobileContainer">
+        <div id="navButtonMobile" onclick="navButtonMobile()" style="cursor: pointer;" class="navButtonMobile"></div>
+        <div id="navButtonMobileCloseTxt" class="navButtonMobileCloseTxt"> 
+            Close
+        </div>
+    </div>
+
+    <!-- <div id="navButtonMobile" onclick="navButtonMobile()" style="cursor: pointer;" class="navButtonMobile">
+        <div class="navButtonMobileCloseTxt"> 
+            Close
+        </div>
+    </div> -->
+
+
+
+
+
+
+
+
+<!-- Process Back Buttons -->
+
+    <div class="backButton1" id="backButton1" onclick="backButton1()" style="cursor: pointer;">
+    </div>
+
+
+
+<div id="wrapper" class="wrapper">
+
+    <div id="navBackgroundBlur" class="navBackgroundBlur">
+    </div>
+
+    <div id="backgroundImage" class="backgroundImage">
+        <!-- <img class="backgroundImage" src="/images/GD/Golem/GolemLogoAnimation.gif" alt=""> -->
+    </div>
+
+
+<!-- Contact page -->
+
+<div id="contactPage" class="contactPage">
+    <div class="contactBackground"></div>
+    <div class="name">Andrew Kubik</div>
+    <div class="email"><a style="color: red;" href="mailto:apkubik@gmail.com">apkubik@gmail.com</a></div>
+    
+    <div class="contactText">If you are looking for a freelance/contract designer. Please feel free to email me at the link above. You can also find me on my socials below.
+    </div>
+
+    <div class="contactSM">
+        <a target="_blank" href="https://www.instagram.com/artofgolem/">
+            <img class="cSM" src="/images/Icon awesome-instagram.png" alt="">
+        </a>
+        <a target="_blank" href="https://www.artstation.com/artofgolem">
+            <img class="cSM" src="/images/Icon awesome-artstation.png" alt="">
+        </a>
+        <a target="_blank" href="https://www.behance.net/andrewkubik">
+            <img class="cSM" src="/images/Icon awesome-behance-square.png" alt="">
+        </a>
+        <a target="_blank" href="https://twitter.com/ArtofGolem">
+            <img class="cSM" src="/images/Icon awesome-twitter-square.png" alt="">
+        </a>
+    </div>
+            
+
+    <div class="resumeLetterofRec">
+        <a class="resumeLetterofRec1" target="_blank" href="/images/GraphicDesignResume2024_AndrewKubik.pdf">Resume</a>
+        <a class="resumeLetterofRec2" target="_blank" href="/images/Andrew Kubik - Letter of Recomendation.pdf">Letter of Recommendation</a>
+        
+    </div>
+    
+</div>
+
+
+
+<!-- Graphic Design Gallery -->
+        <div id="GDgallery" class="GD-gallery">
+            
+            <a href="LaLuer.html" class="GDproject3" style="cursor: pointer;" >
+                <video class="image__img"  autoplay loop muted preload="auto" playsinline style="user-select: none;">
+                    <source src="images/GD/LaLuer/MotionGraphics.mp4" type="video/mp4">
+                </video>
+                <div class="image__title">
+                    La Luer
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+
+            <a href="Golem.html" class="GDproject5" style="cursor: pointer;" >
+                <img class="image__img" src="/images/GD/Golem/GolemLogoAnimation.gif" alt="" style="width: 160%;">
+                <div class="image__title">
+                    GOLEM
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+
+            <a href="BusinessConnectWorld.html" class="GDproject1" style="cursor: pointer;">
+                <img class="image__img" src="/images/GD/BusinessConnectWorld/BusinessConnectWorldLogo.jpg" alt="" style="width: 160%;">
+                <div class="image__title">
+                    Business Connect World
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+
+            <a href="3DProducts.html" class="GDproject4" style="cursor: pointer;">
+                <video class="image__img"  autoplay loop muted preload="auto" playsinline style="user-select: none;">
+                    <source src="images/GD/3D Models/QuipVideo.mp4" type="video/mp4" >
+                </video>
+                <div class="image__title">
+                    3D Products
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+
+            <a href="925.html" class="GDproject7" style="cursor: pointer;">
+                <img class="image__img" src="/images/GD/925/MagazinePlasticCase.jpg" alt="" style="width: 160%;">
+                <div class="image__title">
+                    925
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+
+            <a href="QuoteBooklet.html" class="GDproject2" style="cursor: pointer;">
+                <img class="image__img" src="/images/GD/QuoteBooklet/TopPageMockup.jpg" alt="" style="width: 160%;">
+                <div class="image__title">
+                    Quote Booklet
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+
+            <a href="AlbumCovers.html" class="GDproject8" style="cursor: pointer;">
+                <img class="image__img" src="/images/GD/AlbumCovers/AlbumCoverPG1.jpg" alt="" style="width: 140%;">
+                <div class="image__title">
+                    Album Covers
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+
+            <a href="TrappedInABubble.html" class="GDproject6" style="cursor: pointer;">
+                <img class="image__img" src="/images/GD/TrappedInABubble/TrappedInABubble_Cover.jpg" alt="" style="width: 160%;">
+                <div class="image__title">
+                    Publication
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+
+
+            
+
+            <!-- <a href="Reflections.html" class="GDproject5" style="cursor: pointer;" target="_blank">
+                <img class="image__img" src="/images/GD/Reflections.png" alt="">
+                <div class="image__title">
+                    Reflections
+                </div> 
+                <div class="image__overlay"></div>
+            </a> -->
+            <!-- <div class="GDproject5" style="cursor: pointer;" onclick="GDproject5process()">
+                <img class="image__img" src="/images/GD/Reflections.png" alt="">
+                <div class="image__title">
+                    Reflections
+                </div>
+                <div class="image__overlay"></div>
+            </div> -->
+
+        </div>
+
+        <!-- Process Page -->
+        
+        
+        
+
+
+<!-- Concept Art Gallery -->
+
+        <div id="CAgallery" class="CA-gallery">
+
+            <a href="Limbo.html" class="CAproject8" style="cursor: pointer;">
+                <img class="image__img" src="/images/CA/Cover.jpg" alt="" >
+                <div class="image__title">
+                    Limbo
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+
+            <!-- <div class="CAproject1" style="cursor: pointer;" onclick="CAproject1process()">
+                <img class="image__img" src="/images/CA/Sil Final updated.jpg" alt="" style="margin-top: 250px">
+                <div class="image__title">
+                    Character Design
+                </div>
+                <div class="image__overlay"></div>
+            </div> -->
+
+            <a href="Shaman.html" class="CAproject2" style="cursor: pointer;">
+                <img class="image__img" src="/images/CA/Bow Chara-Final-Crop1.jpg" alt="">
+                <div class="image__title">
+                    Shaman
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+            <!-- <div class="CAproject2" style="cursor: pointer;" onclick="CAproject2process()">
+                <img class="image__img" src="/images/CA/Bow Chara-Final-Crop1.jpg" alt="">
+                <div class="image__title">
+                    Shaman
+                </div>
+                <div class="image__overlay"></div>
+            </div> -->
+
+            <a href="Ana.html" class="CAproject3" style="cursor: pointer;">
+                <img class="image__img_Landscape" src="/images/CA/Character 002 Assecories.jpg" alt="">
+                <div class="image__title">
+                    Ana
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+            <!-- <div class="CAproject3" style="cursor: pointer;" onclick="CAproject3process()">
+                <img class="image__img_Landscape" src="/images/CA/Character 002 Assecories.jpg" alt="">
+                <div class="image__title">
+                    Ana
+                </div>
+                <div class="image__overlay"></div>
+            </div> -->
+        
+            <a href="HorizonTrapper.html" class="CAproject4" style="cursor: pointer;">
+                <img class="image__img_Landscape" src="/images/CA/Horizon Creature Design July Challenge FINAL.jpg" alt="" >
+                <div class="image__title">
+                    Horizon Trapper
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+            <!-- <div class="CAproject4" style="cursor: pointer;" onclick="CAproject4process()">
+                <img class="image__img_Landscape" src="/images/CA/Horizon Creature Design July Challenge FINAL.jpg" alt="" >
+                <div class="image__title">
+                    Horizon Trapper
+                </div>
+                <div class="image__overlay"></div>
+            </div> -->
+
+            <a href="ForestGuardian.html" class="CAproject5" style="cursor: pointer;">
+                <img class="image__img" src="/images/CA/Orchidoid.jpg" alt="">
+                <div class="image__title">
+                    Forest Guardian
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+            <!-- <div class="CAproject5" style="cursor: pointer;" onclick="CAproject5process()">
+                <img class="image__img" src="/images/CA/Orchidoid.jpg" alt="">
+                <div class="image__title">
+                    Forest Guardian
+                </div>
+                <div class="image__overlay"></div>
+            </div> -->
+
+            <a href="Railgun.html" class="CAproject6" style="cursor: pointer;">
+                <img class="image__img_Landscape" src="/images/CA/RailGun Pistol-ConceptPages1.jpg" alt="">
+                <div class="image__title">
+                    Railgun Pistols
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+            <!-- <div class="CAproject6" style="cursor: pointer;" onclick="CAproject6process()">
+                <img class="image__img_Landscape" src="/images/CA/RailGun Pistol-ConceptPages1.jpg" alt="">
+                <div class="image__title">
+                    Railgun Pistols
+                </div>
+                <div class="image__overlay"></div>
+            </div> -->
+
+            <a href="Bucket.html" class="CAproject7" style="cursor: pointer;">
+                <img class="image__img_Landscape" src="/images/CA/GoblinBugBoy-Color.jpg" alt="">
+                <div class="image__title">
+                    Bucket
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+            <!-- <div class="CAproject7" style="cursor: pointer;" onclick="CAproject7process()">
+                <img class="image__img_Landscape" src="/images/CA/GoblinBugBoy-Color.jpg" alt="">
+                <div class="image__title">
+                    Bucket
+                </div>
+                <div class="image__overlay"></div>
+            </div> -->
+
+            
+            <!-- <div class="CAproject8" style="cursor: pointer;" onclick="CAproject8process()">
+                <img class="image__img" src="/images/CA/Cover.jpg" alt="" >
+                <div class="image__title">
+                    Limbo
+                </div>
+                <div class="image__overlay"></div>
+            </div> -->
+            
+        </div>
+
+
+
+
+
+
+
+
+<!-- Jewelry Gallery -->
+        <div id="Jgallery" class="J-gallery">
+
+            <a href="SilverBRAK.html" class="Jproject1" style="cursor: pointer;" target="_blank">
+                <img class="image__img" src="/images/Jewelry/SilverBRAK.JPG" alt="" style="margin-top: -300px;">
+                <div class="image__title">
+                    BRAK
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+
+            <a href="GoldBRAK.html" class="Jproject2" style="cursor: pointer;" target="_blank">
+                <img class="image__img" src="/images/Jewelry/GoldBRAK.JPG" alt="">
+                <div class="image__title">
+                    BRAK
+                </div>
+                <div class="image__overlay"></div>
+            </a>
+            <!-- <a href="GoldBRAK.html" class="Jproject3" style="cursor: pointer;" target="_blank">
+                <img class="image__img" src="/images/Jewelry/GoldBRAK.JPG" alt="">
+                <div class="image__title">
+                    BRAK
+                </div>
+                <div class="image__overlay"></div>
+            </a> -->
+
+        </div>
+
+
+
+
+
+
+<!-- Photo Editing Gallery -->
+    <!-- <div id="PEgallery" class="PE-gallery">
+            <div class="PEproject1">
+                <img class="image__imgPE" src="/images/PhotoEditing/PhotoEdit1.jpg" alt="">
+                <div class="image__title">
+                    Before - After
+                </div>
+                <div class="image__overlay"></div>
+            </div>
+            <div class="PEproject2">
+                <img class="image__imgPE" src="/images/PhotoEditing/PhotoEdit2.jpg" alt="">
+                <div class="image__title">
+                    Before - After
+                </div>
+                <div class="image__overlay"></div>
+            </div>
+            <div class="PEproject3">
+                <img class="image__imgPE" src="/images/Ill/Void2-2.jpg" alt="">
+                <div class="image__title">
+                    Before -- After
+                </div>
+                <div class="image__overlay"></div>
+            </div>
+        </div> -->
+
+
+
+        <!-- <div id="Bgallery" class="B-gallery">
+            <div class="Bproject1">
+                <img class="image__imgPE" src="//" alt="">
+                <div class="image__title">
+                    
+                </div>
+                <div class="image__overlay"></div>
+            </div>
+            <div class="Bproject2">
+                <img class="image__imgPE" src="//" alt="">
+                <div class="image__title">
+                    
+                </div>
+                <div class="image__overlay"></div>
+            </div>
+            <div class="Bproject3">
+                <img class="image__imgPE" src="//" alt="">
+                <div class="image__title">
+                    
+                </div>
+                <div class="image__overlay"></div>
+            </div>
+        </div> -->
+
+
+    </div>
+    <footer></footer>
+    
+    <script src="script.js"></script>
+</body>
+       
+</html>
